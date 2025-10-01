@@ -1,0 +1,13 @@
+[Unit]
+Description=Test Process Monitoring Timer
+Requires=monitor-test.service
+
+[Timer]
+OnCalendar=*:*:00
+OnBootSec=30sec
+OnUnitActiveSec=1min
+AccuracySec=5sec
+Persistent=true
+
+[Install]
+WantedBy=timers.target
